@@ -1,0 +1,24 @@
+{
+  "name": "ne360x",
+  "version": "1.0.3",
+  "description": "Xbox 360 development, porting, and homebrew modding reference skill grounded in XDK 21256.17 (September 2013) and TCR v3.4a (December 2014).",
+  "author": {
+    "name": "RXTan-rz",
+    "url": "https://github.com/xrezero-rz"
+  },
+  "homepage": "https://github.com/xrezero-rz/ne360x",
+  "repository": "https://github.com/xrezero-rz/ne360x",
+  "license": "AGPL-3.0-only",
+  "keywords": [
+    "xbox-360",
+    "homebrew",
+    "rgh",
+    "powerpc",
+    "xenon",
+    "xex",
+    "xlast",
+    "modding",
+    "porting"
+  ],
+  "icon": "./assets/logo.png"
+}

@@ -1,0 +1,30 @@
+name: XDK Fact Correction
+description: Submit a verified correction or missing detail for XDK 21256.17 / TCR v3.4a / RGH workflows.
+title: "[Correction]: "
+labels: ["documentation"]
+body:
+  - type: input
+    id: file
+    attributes:
+      label: Affected file
+      placeholder: skills/ne360x/references/graphics-audio-video-ui.md
+    validations:
+      required: true
+  - type: dropdown
+    id: source_type
+    attributes:
+      label: Evidence source
+      options:
+        - XDK 21256.17 header / CHM doc
+        - TCR v3.4a
+        - Real hardware test (Retail / RGH)
+        - Standard XDK / XDK-GB dev kit test
+        - Community convention (Aurora/DashLaunch/libxenon)
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Current claim vs verified behavior
+    validations:
+      required: true

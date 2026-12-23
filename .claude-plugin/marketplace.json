@@ -1,0 +1,14 @@
+{
+  "name": "rxtan-rz-skills",
+  "description": "Agent skills by RXTan-rz",
+  "owner": {
+    "name": "RXTan-rz"
+  },
+  "plugins": [
+    {
+      "name": "ne360x",
+      "source": "./",
+      "description": "Xbox 360 development, porting, and homebrew modding reference skill"
+    }
+  ]
+}

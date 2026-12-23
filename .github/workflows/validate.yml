@@ -1,0 +1,23 @@
+name: Validate NE360X
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Validate skill and plugin manifests
+        run: python3 skills/ne360x/scripts/validate_ne360x.py skills/ne360x
+
+      - name: Syntax-check Python scripts
+        run: python3 -m py_compile skills/ne360x/scripts/validate_ne360x.py skills/ne360x/scripts/x360_static_audit.py
